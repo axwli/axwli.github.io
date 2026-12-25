@@ -269,8 +269,8 @@ a:hover {
 .network-banner {
   background-color: #ffffff !important;
   background-image:
-    radial-gradient(#ffe8f1 2px, transparent 2px),
-    radial-gradient(#ffe8f1 2px, transparent 2px) !important;
+    radial-gradient(#f4e9ff 2px, transparent 2px),
+    radial-gradient(#f4e9ff 2px, transparent 2px) !important;
   background-position: 0 0, 8px 8px !important;
   background-size: 16px 16px !important;
   color: #d6006c !important;
