@@ -841,3 +841,69 @@ a:hover {
 .list-card.maximized {
   grid-column: 1 / -1;
 }
+
+/* Retro Windows Easter Egg Pop-ups */
+.y2k-popup {
+  position: fixed;
+  width: 260px;
+  max-width: calc(100vw - 24px);
+  background-color: #ffffff;
+  border: 2px solid #d6006c;
+  box-shadow: 4px 4px 0px #d6006c;
+  z-index: 9998;
+  font-family: inherit;
+  animation: popup-in 0.15s ease-out;
+}
+
+@keyframes popup-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.y2k-popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #dbe586;
+  color: #d6006c;
+  border-bottom: 2px solid #d6006c;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.y2k-popup-close {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffd6e8;
+  color: #d6006c;
+  border: 1px solid #d6006c;
+  box-shadow: 1px 1px 0px #d6006c;
+  font-family: monospace;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.y2k-popup-close:hover {
+  background-color: #d6006c;
+  color: #ffffff;
+}
+
+.y2k-popup-body {
+  padding: 12px;
+  font-size: 13px;
+  color: #222;
+  line-height: 1.4;
+}
