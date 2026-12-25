@@ -40,7 +40,10 @@
         <div class="box-header work-header">
           <div class="work-header-row">
             <span class="work-company">Topics</span>
-            <span class="work-date">12/24/2026</span>
+            <div class="window-controls">
+              <button type="button" class="win-btn win-min" aria-label="Minimize list" title="Minimize">_</button>
+              <button type="button" class="win-btn win-max" aria-label="Maximize list" title="Maximize">□</button>
+            </div>
           </div>
         </div>
         <div class="box-body">
@@ -98,7 +101,6 @@
           </div>
           <div class="list-footer">
             <span class="list-count"></span>
-            <button type="button" class="list-toggle-less">Show less</button>
           </div>
         </div>
       </section>
@@ -108,37 +110,39 @@
         <div class="box-header work-header">
           <div class="work-header-row">
             <span class="work-company">Top 5 Albums</span>
-            <span class="work-date">12/24/2026</span>
+            <div class="window-controls">
+              <button type="button" class="win-btn win-min" aria-label="Minimize list" title="Minimize">_</button>
+              <button type="button" class="win-btn win-max" aria-label="Maximize list" title="Maximize">□</button>
+            </div>
           </div>
         </div>
         <div class="box-body">
           <div class="list-grid">
             <a href="https://en.wikipedia.org/wiki/Is_This_It" target="_blank" rel="noopener" class="list-tile">
               <div class="list-tile-img"><img src="images/lists/albums/Is_This_It.webp" alt="Is This It - The Strokes" /></div>
-              <span class="list-caption">Is This It — The Strokes</span>
+              <span class="list-caption">Is This It, The Strokes</span>
             </a>
             <a href="https://genius.com/albums/Ryan-beatty/Boy-in-jeans" target="_blank" rel="noopener" class="list-tile">
               <div class="list-tile-img"><img src="images/lists/albums/Boy_In_Jeans.webp" alt="Boy in Jeans - Ryan Beatty" /></div>
-              <span class="list-caption">Boy in Jeans — Ryan Beatty</span>
+              <span class="list-caption">Boy in Jeans, Ryan Beatty</span>
             </a>
             <a href="https://en.wikipedia.org/wiki/Ti_Amo_(album)" target="_blank" rel="noopener" class="list-tile">
               <div class="list-tile-img"><img src="images/lists/albums/Ti_Amo.webp" alt="Ti Amo - Phoenix" /></div>
-              <span class="list-caption">Ti Amo — Phoenix</span>
+              <span class="list-caption">Ti Amo, Phoenix</span>
             </a>
             <a href="https://en.wikipedia.org/wiki/Norman_Fucking_Rockwell!" target="_blank" rel="noopener" class="list-tile">
               <div class="list-tile-img"><img src="images/lists/albums/NFR.webp" alt="Norman Fucking Rockwell - Lana Del Rey" /></div>
-              <span class="list-caption">Norman Fucking Rockwell! — Lana Del Rey</span>
+              <span class="list-caption">Norman Fucking Rockwell!, Lana Del Rey</span>
             </a>
             <a href="https://en.wikipedia.org/wiki/True_(EP)" target="_blank" rel="noopener" class="list-tile">
               <div class="list-tile-img"><img src="images/lists/albums/True.webp" alt="True - Solange" /></div>
-              <span class="list-caption">True — Solange</span>
+              <span class="list-caption">True, Solange</span>
             </a>
 
             <button type="button" class="list-toggle-more"></button>
           </div>
           <div class="list-footer">
             <span class="list-count"></span>
-            <button type="button" class="list-toggle-less">Show less</button>
           </div>
         </div>
       </section>
@@ -148,7 +152,10 @@
         <div class="box-header work-header">
           <div class="work-header-row">
             <span class="work-company">Top 10 Wine bars</span>
-            <span class="work-date">12/24/2026</span>
+            <div class="window-controls">
+              <button type="button" class="win-btn win-min" aria-label="Minimize list" title="Minimize">_</button>
+              <button type="button" class="win-btn win-max" aria-label="Maximize list" title="Maximize">□</button>
+            </div>
           </div>
         </div>
         <div class="box-body">
@@ -199,7 +206,6 @@
           </div>
           <div class="list-footer">
             <span class="list-count"></span>
-            <button type="button" class="list-toggle-less">Show less</button>
           </div>
         </div>
       </section>
@@ -209,7 +215,10 @@
         <div class="box-header work-header">
           <div class="work-header-row">
             <span class="work-company">Perfume Shelf</span>
-            <span class="work-date">12/24/2026</span>
+            <div class="window-controls">
+              <button type="button" class="win-btn win-min" aria-label="Minimize list" title="Minimize">_</button>
+              <button type="button" class="win-btn win-max" aria-label="Maximize list" title="Maximize">□</button>
+            </div>
           </div>
         </div>
         <div class="box-body">
@@ -255,7 +264,6 @@
           </div>
           <div class="list-footer">
             <span class="list-count"></span>
-            <button type="button" class="list-toggle-less">Show less</button>
           </div>
         </div>
       </section>
@@ -267,8 +275,9 @@
       const tiles = card.querySelectorAll(".list-tile");
       const total = tiles.length;
       const moreBtn = card.querySelector(".list-toggle-more");
-      const lessBtn = card.querySelector(".list-toggle-less");
       const countLabel = card.querySelector(".list-count");
+      const minBtn = card.querySelector(".win-min");
+      const maxBtn = card.querySelector(".win-max");
 
       if (countLabel) {
         countLabel.textContent = `${total} ${total === 1 ? "item" : "items"}`;
@@ -278,14 +287,37 @@
       if (moreBtn) {
         if (extra > 0) {
           moreBtn.textContent = `+${extra}`;
-          moreBtn.addEventListener("click", () => card.classList.add("expanded"));
+          moreBtn.addEventListener("click", () => {
+            card.classList.add("expanded", "maximized");
+            card.classList.remove("minimized");
+            if (maxBtn) {
+              maxBtn.textContent = "❐";
+              maxBtn.title = "Restore";
+            }
+            if (minBtn) minBtn.textContent = "_";
+          });
         } else {
           moreBtn.style.display = "none";
         }
       }
 
-      if (lessBtn) {
-        lessBtn.addEventListener("click", () => card.classList.remove("expanded"));
+      if (minBtn) {
+        minBtn.addEventListener("click", () => {
+          card.classList.remove("maximized", "expanded", "minimized");
+          if (maxBtn) {
+            maxBtn.textContent = "□";
+            maxBtn.title = "Maximize";
+          }
+          minBtn.textContent = "_";
+        });
+      }
+
+      if (maxBtn) {
+        maxBtn.addEventListener("click", () => {
+          card.classList.add("maximized", "expanded");
+          card.classList.remove("minimized");
+          if (minBtn) minBtn.textContent = "_";
+        });
       }
     });
 

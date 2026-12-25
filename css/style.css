@@ -685,18 +685,6 @@ a:hover {
   color: var(--box-header-text, #4a5200);
 }
 
-.list-toggle-less {
-  display: none;
-  background: none;
-  border: none;
-  padding: 0;
-  font: inherit;
-  font-weight: bold;
-  color: #d6006c;
-  cursor: pointer;
-  text-decoration: underline;
-}
-
 .list-card.expanded .list-toggle-less {
   display: inline;
 }
@@ -807,4 +795,49 @@ a:hover {
     opacity: 0;
     transform: translate(-50%, calc(-50% + 22px)) scale(0.3) rotate(90deg);
   }
+}
+
+/* Align title left and window buttons right */
+.list-box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.window-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.win-btn {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #dbe586;
+  color: #d6006c;
+  border: 1px solid #d6006c;
+  box-shadow: 1px 1px 0px #d6006c;
+  font-family: monospace;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.win-btn:hover {
+  background-color: #ffd6e8;
+}
+
+.win-btn:active {
+  box-shadow: none;
+  transform: translate(1px, 1px);
+}
+
+
+/* Maximized: expand to show all items (and span full width if in a multi-column grid) */
+.list-card.maximized {
+  grid-column: 1 / -1;
 }
