@@ -512,3 +512,53 @@ a:hover {
   background-size: 20px 20px;
   background-position: 0 0, 10px 10px;
 }
+
+/* Clickable Coursework Popover Tooltip */
+.course-item {
+  position: relative;
+  display: inline-block;
+}
+
+.course-trigger {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--link-color);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.course-trigger:hover {
+  text-decoration: underline;
+}
+
+.course-tooltip {
+  display: none;
+  position: absolute;
+  bottom: 130%; /* Appears right above the course */
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #dbe586;
+  color: var(--box-header-text);
+  border: 1px solid #d6006c;
+  padding: 6px 10px;
+  font-size: 11px;
+  white-space: nowrap;
+  z-index: 100;
+  box-shadow: 2px 2px 0px #d6006c; /* Subtle Y2K drop shadow */
+}
+
+.course-tooltip a {
+  color: #d6006c;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.course-tooltip a:hover {
+  text-decoration: underline;
+}
+
+.course-item.open .course-tooltip {
+  display: block;
+}

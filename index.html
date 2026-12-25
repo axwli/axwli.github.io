@@ -83,7 +83,38 @@
             <tr>
               <td class="label-col">Coursework</td>
               <td>
-                During undergrad I took a variety of classes thanks to the liberal arts education <s>enforced</s> prescribed by the honors program. My favorites were: CMN 151, HIS 102X, MAT 145, MAT 150A, SOC 195. Forever grateful to have learned so much in such little time!
+                During undergrad I took a variety of classes thanks to the liberal arts education <s>enforced</s> prescribed by the honors program. My favorites were:
+                <span class="course-item">
+                  <button type="button" class="course-trigger">CMN 151</button>
+                  <span class="course-tooltip">
+                    <a href="https://lettersandscience.ucdavis.edu/events/cmn-151213-science-social-complexity" target="_blank" rel="noopener">CMN 151: Social Systems and Complexity ↗</a>
+                  </span>
+                </span>,
+                <span class="course-item">
+                  <button type="button" class="course-trigger">HIS 102X</button>
+                  <span class="course-tooltip">
+                    <a href="https://honors.ucdavis.edu/browse-honors-courses" target="_blank" rel="noopener">HIS 102X: Comics & Graphic Histories ↗</a>
+                  </span>
+                </span>,
+                <span class="course-item">
+                  <button type="button" class="course-trigger">MAT 145</button>
+                  <span class="course-tooltip">
+                    <a href="https://www.math.ucdavis.edu/courses/syllabus_detail?cm_id=109" target="_blank" rel="noopener">MAT 145: Combinatorics ↗</a>
+                  </span>
+                </span>,
+                <span class="course-item">
+                  <button type="button" class="course-trigger">MAT 150A</button>
+                  <span class="course-tooltip">
+                    <a href="https://www.math.ucdavis.edu/courses/syllabus_detail?cm_id=84" target="_blank" rel="noopener">MAT 150A: Modern Algebra ↗</a>
+                  </span>
+                </span>,
+                <span class="course-item">
+                  <button type="button" class="course-trigger">SOC 195</button>
+                  <span class="course-tooltip">
+                    <a href="https://honors.ucdavis.edu/browse-honors-courses" target="_blank" rel="noopener">SOC 195: AI in Society ↗</a>
+                  </span>
+                </span>.
+                Forever grateful to have learned so much in such little time!
               </td>
             </tr>
           </table>
@@ -163,6 +194,23 @@
         btn.textContent = '✓ Link Copied!';
         setTimeout(() => (btn.textContent = '↗ Forward to Friend'), 2000);
       });
+    });
+  </script>
+  <script>
+    document.addEventListener("click", (e) => {
+      const trigger = e.target.closest(".course-trigger");
+
+      if (trigger) {
+        const item = trigger.closest(".course-item");
+        const isOpen = item.classList.contains("open");
+        document.querySelectorAll(".course-item.open").forEach((el) => el.classList.remove("open"));
+        if (!isOpen) item.classList.add("open");
+        return;
+      }
+
+      if (!e.target.closest(".course-tooltip")) {
+        document.querySelectorAll(".course-item.open").forEach((el) => el.classList.remove("open"));
+      }
     });
   </script>
 </body>
