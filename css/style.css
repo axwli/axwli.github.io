@@ -776,3 +776,10 @@ a:hover {
   background-position: 0 0, 8px 8px;
   background-size: 16px 16px;
 }
+
+.list-tile.contain img {
+  object-fit: contain;
+  background-color: #ffffff; /* Matches white Fragrantica backgrounds */
+  padding: 6px;              /* Gives the bottle a little breathing room */
+  box-sizing: border-box;
+}
