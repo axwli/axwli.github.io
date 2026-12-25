@@ -32,7 +32,6 @@
       <aside class="left-col">
         <h2 class="profile-name">Amanda Li</h2>
         <div class="profile-hero">
-          <!-- Replace with your own photo in images/profile.jpg -->
           <img src="images/home/me.webp" alt="Amanda" class="profile-pic" />
           <div class="profile-meta">
             <p class="tagline">“~it's a pill tipped back, it's a moon eclipsed~”</p>
@@ -45,7 +44,7 @@
         <!-- Contact Amanda -->
         <section class="box">
           <div class="box-header">Contact Amanda</div>
-          <div class="box-body contact-grid">
+          <div class="box-body contact-grid contact-card-polka">
             <a href="mailto:amandaxwli@gmail.com">✉ Send Message</a>
             <button type="button" id="copy-url-btn">↗ Forward to Friend</button>
             <a href="https://linkedin.com/in/axwli" target="_blank" rel="noopener">＋ Add to Friends</a>
@@ -93,7 +92,7 @@
                 <span class="course-item">
                   <button type="button" class="course-trigger">HIS 102X</button>
                   <span class="course-tooltip">
-                    <a href="https://honors.ucdavis.edu/browse-honors-courses" target="_blank" rel="noopener">HIS 102X: Comics & Graphic Histories ↗</a>
+                    <a href="https://honors.ucdavis.edu/browse-honors-courses" target="_blank" rel="noopener">HIS 102X: Comics &amp; Graphic Histories ↗</a>
                   </span>
                 </span>,
                 <span class="course-item">
@@ -123,7 +122,12 @@
 
       <!-- RIGHT COLUMN -->
       <div class="right-col">
-        <div class="network-banner">Amanda is in your extended network!</div>
+        <!-- Network Banner -->
+        <div class="network-banner">
+          <div class="network-box-text">
+            Amanda is in your extended network!
+          </div>
+        </div>
 
         <!-- Amanda's Blurbs -->
         <section class="box">
@@ -169,7 +173,7 @@
         <!-- Amanda's Friends Comments (Ready to wire up to Supabase/Firebase!) -->
         <section class="box" id="comments">
           <div class="box-header">Amanda's Friends Comments</div>
-          <div class="box-body">
+          <div class="box-body comments-polka">
             <form class="comment-form" id="comment-form">
               <input type="text" id="comment-name" placeholder="Name (optional)" />
               <input type="url" id="comment-url" placeholder="Your website URL (optional)" />
@@ -188,15 +192,15 @@
   <script src="js/player.js"></script>
   <script>
     // "Forward to Friend" button copies the current URL
-    document.getElementById('copy-url-btn').addEventListener('click', () => {
+    document.getElementById("copy-url-btn").addEventListener("click", () => {
       navigator.clipboard.writeText(window.location.href).then(() => {
-        const btn = document.getElementById('copy-url-btn');
-        btn.textContent = '✓ Link Copied!';
-        setTimeout(() => (btn.textContent = '↗ Forward to Friend'), 2000);
+        const btn = document.getElementById("copy-url-btn");
+        btn.textContent = "✓ Link Copied!";
+        setTimeout(() => (btn.textContent = "↗ Forward to Friend"), 2000);
       });
     });
-  </script>
-  <script>
+
+    // Clickable coursework tooltip popovers
     document.addEventListener("click", (e) => {
       const trigger = e.target.closest(".course-trigger");
 

@@ -267,12 +267,23 @@ a:hover {
 
 /* Extended Network Banner (Top Right) */
 .network-banner {
-  border: 2px solid #222;
-  padding: 14px;
+  background-color: #ffffff !important;
+  background-image:
+    radial-gradient(#ffe8f1 2px, transparent 2px),
+    radial-gradient(#ffe8f1 2px, transparent 2px) !important;
+  background-position: 0 0, 8px 8px !important;
+  background-size: 16px 16px !important;
+  color: #d6006c !important;
+  border: 2px solid #d6006c !important;
   text-align: center;
-  font-size: 15px;
   font-weight: bold;
+  padding: 12px;
   margin-bottom: 18px;
+}
+
+.network-banner .network-box-text {
+  background: transparent !important;
+  color: #d6006c !important;
 }
 
 /* Blurbs */
@@ -745,4 +756,23 @@ a:hover {
     radial-gradient(#008471 1.5px, transparent 1.5px);
     background-size: 20px 20px;
     background-position: 0 0, 10px 10px;
+}
+
+/* White + light blue 45° polka-dot background for Top 10 Songs */
+.contact-card-polka {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(#e1f4ff 2px, transparent 2px),
+    radial-gradient(#e1f4ff 2px, transparent 2px);
+  background-position: 0 0, 8px 8px;
+  background-size: 16px 16px;
+}
+
+.comments-polka {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(#fff3b0 2px, transparent 2px),
+    radial-gradient(#fff3b0 2px, transparent 2px);
+  background-position: 0 0, 8px 8px;
+  background-size: 16px 16px;
 }
