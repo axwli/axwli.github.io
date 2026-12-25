@@ -725,3 +725,24 @@ a:hover {
   transform: translateY(1px);
   box-shadow: 1px 1px 0px #d6006c;
 }
+
+/* Polka-dot secondary background for the Lists page */
+.polka-dot-lists {
+    flex: 1; /* Stretches to fill the rest of the page height */
+    background-color: #FFECDB;
+    background-image:
+    radial-gradient(#FF994D 1.5px, transparent 1.5px),
+    radial-gradient(#FF994D 1.5px, transparent 1.5px);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+}
+
+.polka-dot-blog {
+    flex: 1; /* Stretches to fill the rest of the page height */
+    background-color: #F3ECFF;
+    background-image:
+    radial-gradient(#008471 1.5px, transparent 1.5px),
+    radial-gradient(#008471 1.5px, transparent 1.5px);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+}
