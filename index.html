@@ -182,10 +182,10 @@
           <div class="box-header">Guestbook</div>
           <div class="box-body comments-polka">
             <form class="comment-form" id="comment-form">
-              <input type="text" id="comment-name" placeholder="Name (optional)" />
+              <input type="text" id="comment-name" placeholder="Name" />
               <input type="url" id="comment-url" placeholder="Your website URL (optional)" />
               <textarea id="comment-body" rows="3" placeholder="Leave a comment!" required></textarea>
-              <button type="submit">Post Comment</button>
+              <button type="submit">Send</button>
             </form>
             <div id="comments-list" style="margin-top: 12px;">
             </div>
@@ -225,5 +225,9 @@
   </script>
   <script src="js/sparkles.js"></script>
   <script src="js/tinashe_easter_egg.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/comments.js"></script>
+</body>
 </body>
 </html>
