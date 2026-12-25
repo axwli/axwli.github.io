@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amanda's Space</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Top Pink Banner -->
+    <header class="site-header">
+      <h1>amanda's space</h1>
+    </header>
+
+    <!-- Bright Orange Nav Bar -->
+    <nav class="site-nav">
+      <a href="index.html" class="active">Home</a>
+      <span class="nav-sep">|</span>
+      <a href="work.html">Work</a>
+      <span class="nav-sep">|</span>
+      <a href="lists.html">Lists</a>
+      <span class="nav-sep">|</span>
+      <a href="blog.html">Blog</a>
+      <span class="nav-sep">|</span>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Main 2-Column MySpace Layout -->
+    <main class="profile-grid">
+      <!-- LEFT COLUMN -->
+      <aside class="left-col">
+        <h2 class="profile-name">Amanda</h2>
+        <div class="profile-hero">
+          <!-- Replace with your own photo in images/profile.jpg -->
+          <img src="images/profile.jpg" alt="Amanda" class="profile-pic" />
+          <div class="profile-meta">
+            <p class="tagline">“~it's a pill tipped back, it's a moon eclipsed~”</p>
+            <p>Female<br />Libra ♎︎♎︎♐︎<br />San Francisco, California</p>
+            <span class="online-badge">● Online Now!</span>
+            <p class="last-updated">Last updated: Dec 2026</p>
+          </div>
+        </div>
+
+        <!-- Contact Amanda -->
+        <section class="box">
+          <div class="box-header">Contact Amanda</div>
+          <div class="box-body contact-grid">
+            <a href="mailto:amandaxwli@gmail.com">✉ Send Message</a>
+            <button type="button" id="copy-url-btn">↗ Forward to Friend</button>
+            <a href="https://linkedin.com/in/axwli" target="_blank" rel="noopener">＋ Add to Friends</a>
+            <a href="https://github.com/axwli" target="_blank" rel="noopener">★ Add to Favorites</a>
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener">⊘ Block User</a>
+            <a href="#comments">▲ Rank User</a>
+          </div>
+        </section>
+
+        <!-- Top 10 MP3 Music Player -->
+        <section class="box">
+          <div class="box-header">Amanda's Current Top 10 Songs</div>
+          <div class="box-body">
+            <div class="player-now-playing" id="now-playing">Click a song to play!</div>
+            <div class="player-controls">
+              <button type="button" id="prev-btn">◀◀</button>
+              <button type="button" id="play-pause-btn">▶ Play</button>
+              <button type="button" id="next-btn">▶▶</button>
+            </div>
+            <audio id="audio-player" style="width: 100%; height: 28px; margin-bottom: 6px;" controls></audio>
+            <ul class="tracklist" id="tracklist"></ul>
+          </div>
+        </section>
+
+        <!-- Amanda's Interests -->
+        <section class="box">
+          <div class="box-header">Amanda's Interests</div>
+          <table class="interests-table">
+            <tr>
+              <td class="label-col">General</td>
+              <td>
+                I love a good weekend trip, especially when I get to make the itinerary. I like taking photos of my friends, discovering cozy wine bars, and collecting museum magnets. Occasionally I will rollerblade. Statistically, I’m due for my next Big Fall, which is why I’ve been treading lightly. For a while I attempted to walk every street in every city I’ve lived in. This hobby began during my internship at Stanford (which proved to be too hilly), then at Davis (which proved to be too boring), and later in Dublin (too crowded, gave up after one week). I am roughly 60% done with my hometown of Foster City, though!
+              </td>
+            </tr>
+            <tr>
+              <td class="label-col">Coursework</td>
+              <td>
+                During undergrad I took a variety of classes thanks to the liberal arts education <s>enforced</s> prescribed by the honors program. My favorites were: CMN 151, HIS 102X, MAT 145, MAT 150A, SOC 195. Forever grateful to have learned so much in such little time!
+              </td>
+            </tr>
+          </table>
+        </section>
+      </aside>
+
+      <!-- RIGHT COLUMN -->
+      <div class="right-col">
+        <div class="network-banner">Amanda is in your extended network!</div>
+
+        <!-- Amanda's Blurbs -->
+        <section class="box">
+          <div class="box-header">Amanda's Blurbs</div>
+          <div class="box-body">
+            <h3 class="blurb-title">About me:</h3>
+            <p class="blurb-text">
+              Hi! My name is Amanda, but if you've found my page, then we are now friends for life, so you can call me Mandy. I recently graduated from UC Davis with a degree in Data Science. I added two minors along the way: Mathematics for the rigor, and Communication for a change in scenery. In between terms, I interned at a variety of consulting and tech companies. Currently looking for 2027 full-time opportunities in product and data!
+            </p>
+
+            <h3 class="blurb-title">Who I'd like to meet:</h3>
+            <p class="blurb-text" style="margin-bottom: 0;">
+              I am fascinated by my peers who know exactly who they wish to become. Simultaneously, I find myself surrounded by people who have lived multiple lives, who spontaneously move across the world, who end up figuring it out despite having no plan. Above all, I am deeply captivated by those who are comfortable contending with two seemingly contradictory truths ;).
+            </p>
+          </div>
+        </section>
+
+        <!-- Amanda's Friends -->
+        <section class="box">
+          <div class="box-header">Amanda's Friends</div>
+          <div class="box-body">
+            <div class="friends-grid">
+              <div class="friend-card">
+                <img src="images/soba.jpg" alt="Soba" />
+                <span>Soba</span>
+              </div>
+              <div class="friend-card">
+                <img src="images/imanifesto.jpg" alt="Imanifesto" />
+                <span>Imanifesto</span>
+              </div>
+              <div class="friend-card">
+                <img src="images/polo.jpg" alt="PoLo" />
+                <span>PoLo</span>
+              </div>
+              <div class="friend-card">
+                <img src="images/tom.jpg" alt="Tom" />
+                <span>Tom</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Amanda's Friends Comments (Ready to wire up to Supabase/Firebase!) -->
+        <section class="box" id="comments">
+          <div class="box-header">Amanda's Friends Comments</div>
+          <div class="box-body">
+            <form class="comment-form" id="comment-form">
+              <input type="text" id="comment-name" placeholder="Name (optional)" />
+              <input type="url" id="comment-url" placeholder="Your website URL (optional)" />
+              <textarea id="comment-body" rows="3" placeholder="Leave a comment!" required></textarea>
+              <button type="submit">Post Comment</button>
+            </form>
+            <div id="comments-list" style="margin-top: 12px;">
+              <p style="color: #666; font-style: italic;">No comments yet — be the first! (We'll hook this up to a free database next so comments save for everyone.)</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/player.js"></script>
+  <script>
+    // "Forward to Friend" button copies the current URL
+    document.getElementById('copy-url-btn').addEventListener('click', () => {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        const btn = document.getElementById('copy-url-btn');
+        btn.textContent = '✓ Link Copied!';
+        setTimeout(() => (btn.textContent = '↗ Forward to Friend'), 2000);
+      });
+    });
+  </script>
+</body>
+</html>

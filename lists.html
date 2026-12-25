@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lists — Amanda's Space</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="site-header">
+      <h1>amanda's space</h1>
+    </header>
+
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <span class="nav-sep">|</span>
+      <a href="work.html">Work</a>
+      <span class="nav-sep">|</span>
+      <a href="lists.html" class="active">Lists</a>
+      <span class="nav-sep">|</span>
+      <a href="blog.html">Blog</a>
+      <span class="nav-sep">|</span>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <main style="padding: 20px;">
+      <section class="box">
+        <div class="box-header">My Lists</div>
+        <div class="box-body">
+          <p style="margin: 0 0 10px 0;">
+            This page is meant to help you understand my personal taste and to help me organize my lists.
+          </p>
+          <button
+            type="button"
+            id="random-link-btn"
+            style="background: var(--nav-bg); color: #fff; border: none; padding: 6px 12px; font-family: inherit; font-weight: bold; cursor: pointer;"
+          >
+            Jump to a random link
+          </button>
+        </div>
+      </section>
+
+      <section class="box">
+        <div class="box-header">Topics</div>
+        <div class="box-body">
+          <p style="margin: 0 0 8px 0;">Here is a list of topics I find interesting.</p>
+          <ul style="margin: 0; padding-left: 18px;" id="topic-links">
+            <li>Conway’s game of life</li>
+            <li>Cantor’s Diagonal Argument</li>
+            <li>The combinatorics of origami</li>
+            <li>Schelling's Model of Segregation</li>
+            <li>Fundamental attribution error</li>
+            <li>Ritual adoption in the Peruvian Altiplano</li>
+            <li>
+              <a href="https://arxiv.org/abs/1803.09288" target="_blank" rel="noopener">The geometry of culture</a>
+            </li>
+            <li>Credit card numbers</li>
+            <li>
+              <a href="https://en.wikipedia.org/wiki/Proofs_of_Fermat%27s_little_theorem" target="_blank" rel="noopener">Proof of Fermat’s Little Theorem using necklaces</a>
+            </li>
+            <li>
+              <a href="https://en.wikipedia.org/wiki/EBay_stalking_scandal" target="_blank" rel="noopener">eBay stalking scandal</a>
+            </li>
+            <li>
+              <a href="https://cdn.rippling.com/static/blog/12_C_DPoem.pdf" target="_blank" rel="noopener">Our Billboard struck a nerve, it seems</a>
+            </li>
+            <li>Death of Jane Stanford</li>
+            <li>Four color theorem</li>
+            <li>Penalty shootouts</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="box">
+        <div class="box-header">Top 5 Albums</div>
+        <div class="box-body">
+          <ol style="margin: 0; padding-left: 18px;">
+            <li>Is This It — The Strokes</li>
+            <li>Boy in Jeans — Ryan Beatty</li>
+            <li>Ti Amo — Phoenix</li>
+            <li>Norman Fucking Rockwell — Lana Del Rey</li>
+            <li>True — Solange</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="box">
+        <div class="box-header">Top 10 Wine Bars</div>
+        <div class="box-body">
+          <p style="margin: 0 0 8px 0; font-style: italic;">Very Gen Z list, I know. This will likely change by the end of the year…</p>
+          <ol style="margin: 0; padding-left: 18px;">
+            <li>The Four Horsemen; Brooklyn, NY</li>
+            <li>Malatesta Trattoria; West Village, NY</li>
+            <li>Moonflower; West Village, NY</li>
+            <li>Lai Rai; Chinatown, NY</li>
+            <li>Skin Contact; Lower East Side, NY</li>
+            <li>Goodtime Bar; San Jose, CA</li>
+            <li>Little Wine House; San Jose, CA</li>
+            <li>Buddy; San Francisco, CA</li>
+            <li>Part Time Lover; San Diego, CA</li>
+            <li>Little Wine House; Carlsbad, CA</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="box">
+        <div class="box-header">Perfume Shelf</div>
+        <div class="box-body">
+          <ul style="margin: 0; padding-left: 18px;">
+            <li>Orphéon — Diptyque</li>
+            <li>Dossier Citrus Matcha</li>
+            <li>Dossier Musky Violet</li>
+            <li>Dossier Woody Sage</li>
+            <li>Glossier You</li>
+            <li>Clinique Happy</li>
+            <li>d'Annam Strawberry Mochi</li>
+            <li>Replica On a Date</li>
+            <li>Le Labo Baie 19</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('random-link-btn').addEventListener('click', () => {
+      const links = Array.from(document.querySelectorAll('#topic-links a'));
+      if (links.length === 0) return;
+      const randomLink = links[Math.floor(Math.random() * links.length)];
+      window.open(randomLink.href, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
