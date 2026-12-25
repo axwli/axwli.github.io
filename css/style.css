@@ -783,3 +783,28 @@ a:hover {
   padding: 6px;              /* Gives the bottle a little breathing room */
   box-sizing: border-box;
 }
+
+/* Y2K Green Cursor Sparkles */
+.cursor-sparkle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  font-size: 14px;
+  line-height: 1;
+  color: #dbe586;
+  text-shadow: 0 0 4px #a8cf45, 0 0 6px #78a800;
+  transform: translate(-50%, -50%);
+  animation: sparkle-fade 0.9s ease-out forwards;
+  user-select: none;
+}
+
+@keyframes sparkle-fade {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, calc(-50% + 22px)) scale(0.3) rotate(90deg);
+  }
+}
