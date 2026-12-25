@@ -8,7 +8,7 @@
     { title: "popstar.exe", body: "🎶 Just a girl with the stars in her brown eyes" },
     { title: "New instant message", body: "Never stop partying" },
     { title: "AIM buddy list", body: "💬 ScHoolboy Q has signed on" },
-    { title: "brainrot.exe", body: "brainrot brainrot brainrot brainrot brainrot" }
+    { title: "brainrot.exe", body: "brainrot brainrot brainrot brainrot" }
   ];
 
   const audio = document.getElementById("audio-player");
