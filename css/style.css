@@ -907,3 +907,16 @@ a:hover {
   color: #222;
   line-height: 1.4;
 }
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-rabbits {
+  height: 62px;       /* Adjust this number to resize the logo */
+  width: auto;        /* Keeps the image from stretching */
+  object-fit: contain;
+  margin: -14px 0;
+}
