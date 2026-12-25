@@ -24,112 +24,294 @@
       <a href="contact.html">Contact</a>
     </nav>
 
-    <main style="padding: 20px;">
-      <section class="box">
-        <div class="box-header">My Lists</div>
+    <main class="lists-main">
+      <!-- Intro Copy + Random Link Button -->
+      <section class="box lists-intro">
         <div class="box-body">
-          <p style="margin: 0 0 10px 0;">
+          <p>
             This page is meant to help you understand my personal taste and to help me organize my lists.
           </p>
-          <button
-            type="button"
-            id="random-link-btn"
-            style="background: var(--nav-bg); color: #fff; border: none; padding: 6px 12px; font-family: inherit; font-weight: bold; cursor: pointer;"
-          >
-            Jump to a random link
+          <button type="button" id="random-link-btn" class="random-link-btn">
+            Jump to a random link ↗
           </button>
         </div>
       </section>
 
-      <section class="box">
-        <div class="box-header">Topics</div>
+      <!-- LIST 1: Topics -->
+      <section class="box list-card">
+        <div class="box-header work-header">
+          <div class="work-header-row">
+            <span class="work-company">Topics</span>
+            <span class="work-date">12/24/2026</span>
+          </div>
+        </div>
         <div class="box-body">
-          <p style="margin: 0 0 8px 0;">Here is a list of topics I find interesting.</p>
-          <ul style="margin: 0; padding-left: 18px;" id="topic-links">
-            <li>Conway’s game of life</li>
-            <li>Cantor’s Diagonal Argument</li>
-            <li>The combinatorics of origami</li>
-            <li>Schelling's Model of Segregation</li>
-            <li>Fundamental attribution error</li>
-            <li>Ritual adoption in the Peruvian Altiplano</li>
-            <li>
-              <a href="https://arxiv.org/abs/1803.09288" target="_blank" rel="noopener">The geometry of culture</a>
-            </li>
-            <li>Credit card numbers</li>
-            <li>
-              <a href="https://en.wikipedia.org/wiki/Proofs_of_Fermat%27s_little_theorem" target="_blank" rel="noopener">Proof of Fermat’s Little Theorem using necklaces</a>
-            </li>
-            <li>
-              <a href="https://en.wikipedia.org/wiki/EBay_stalking_scandal" target="_blank" rel="noopener">eBay stalking scandal</a>
-            </li>
-            <li>
-              <a href="https://cdn.rippling.com/static/blog/12_C_DPoem.pdf" target="_blank" rel="noopener">Our Billboard struck a nerve, it seems</a>
-            </li>
-            <li>Death of Jane Stanford</li>
-            <li>Four color theorem</li>
-            <li>Penalty shootouts</li>
-          </ul>
+          <p class="list-meta">Here is a list of topics I find interesting.</p>
+          <div class="list-grid">
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/conways-game-of-life.jpg" alt="Conway’s game of life" /></div>
+              <span class="list-caption">Conway’s game of life</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/cantor-diagonal.jpg" alt="Cantor’s Diagonal Argument" /></div>
+              <span class="list-caption">Cantor’s Diagonal Argument</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/origami-combinatorics.jpg" alt="The combinatorics of origami" /></div>
+              <span class="list-caption">The combinatorics of origami</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/schelling-model.jpg" alt="Schelling's Model of Segregation" /></div>
+              <span class="list-caption">Schelling's Model of Segregation</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/fundamental-attribution-error.jpg" alt="Fundamental attribution error" /></div>
+              <span class="list-caption">Fundamental attribution error</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/peruvian-altiplano.jpg" alt="Ritual adoption in the Peruvian Altiplano" /></div>
+              <span class="list-caption">Ritual adoption in the Peruvian Altiplano</span>
+            </a>
+            <a href="https://arxiv.org/abs/1803.09288" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/geometry-of-culture.jpg" alt="The geometry of culture" /></div>
+              <span class="list-caption">The geometry of culture</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/credit-card-numbers.jpg" alt="Credit card numbers" /></div>
+              <span class="list-caption">Credit card numbers</span>
+            </a>
+            <a href="https://en.wikipedia.org/wiki/Proofs_of_Fermat's_little_theorem" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/fermats-little-theorem.jpg" alt="Proof of Fermat’s Little Theorem using necklaces" /></div>
+              <span class="list-caption">Proof of Fermat’s Little Theorem using necklaces</span>
+            </a>
+            <a href="https://en.wikipedia.org/wiki/EBay_stalking_scandal" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/ebay-stalking-scandal.jpg" alt="eBay stalking scandal" /></div>
+              <span class="list-caption">eBay stalking scandal</span>
+            </a>
+            <a href="https://cdn.rippling.com/static/blog/12_C_DPoem.pdf" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/rippling-billboard.jpg" alt="Our Billboard struck a nerve, it seems" /></div>
+              <span class="list-caption">Our Billboard struck a nerve, it seems</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/jane-stanford.jpg" alt="Death of Jane Stanford" /></div>
+              <span class="list-caption">Death of Jane Stanford</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/four-color-theorem.jpg" alt="Four color theorem" /></div>
+              <span class="list-caption">Four color theorem</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/penalty-shootouts.jpg" alt="Penalty shootouts" /></div>
+              <span class="list-caption">Penalty shootouts</span>
+            </a>
+
+            <button type="button" class="list-toggle-more"></button>
+          </div>
+          <div class="list-footer">
+            <span class="list-count"></span>
+            <button type="button" class="list-toggle-less">Show less</button>
+          </div>
         </div>
       </section>
 
-      <section class="box">
-        <div class="box-header">Top 5 Albums</div>
+      <!-- LIST 2: Top 5 Albums -->
+      <section class="box list-card">
+        <div class="box-header work-header">
+          <div class="work-header-row">
+            <span class="work-company">Top 5 Albums</span>
+            <span class="work-date">12/24/2026</span>
+          </div>
+        </div>
         <div class="box-body">
-          <ol style="margin: 0; padding-left: 18px;">
-            <li>Is This It — The Strokes</li>
-            <li>Boy in Jeans — Ryan Beatty</li>
-            <li>Ti Amo — Phoenix</li>
-            <li>Norman Fucking Rockwell — Lana Del Rey</li>
-            <li>True — Solange</li>
-          </ol>
+          <div class="list-grid">
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/is-this-it.jpg" alt="Is This It - The Strokes" /></div>
+              <span class="list-caption">Is This It — The Strokes</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/boy-in-jeans.jpg" alt="Boy in Jeans - Ryan Beatty" /></div>
+              <span class="list-caption">Boy in Jeans — Ryan Beatty</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/ti-amo.jpg" alt="Ti Amo - Phoenix" /></div>
+              <span class="list-caption">Ti Amo — Phoenix</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/nfr.jpg" alt="Norman Fucking Rockwell - Lana Del Rey" /></div>
+              <span class="list-caption">Norman Fucking Rockwell — Lana Del Rey</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/true-solange.jpg" alt="True - Solange" /></div>
+              <span class="list-caption">True — Solange</span>
+            </a>
+
+            <button type="button" class="list-toggle-more"></button>
+          </div>
+          <div class="list-footer">
+            <span class="list-count"></span>
+            <button type="button" class="list-toggle-less">Show less</button>
+          </div>
         </div>
       </section>
 
-      <section class="box">
-        <div class="box-header">Top 10 Wine Bars</div>
+      <!-- LIST 3: Top 10 Wine bars -->
+      <section class="box list-card">
+        <div class="box-header work-header">
+          <div class="work-header-row">
+            <span class="work-company">Top 10 Wine bars</span>
+            <span class="work-date">12/24/2026</span>
+          </div>
+        </div>
         <div class="box-body">
-          <p style="margin: 0 0 8px 0; font-style: italic;">Very Gen Z list, I know. This will likely change by the end of the year…</p>
-          <ol style="margin: 0; padding-left: 18px;">
-            <li>The Four Horsemen; Brooklyn, NY</li>
-            <li>Malatesta Trattoria; West Village, NY</li>
-            <li>Moonflower; West Village, NY</li>
-            <li>Lai Rai; Chinatown, NY</li>
-            <li>Skin Contact; Lower East Side, NY</li>
-            <li>Goodtime Bar; San Jose, CA</li>
-            <li>Little Wine House; San Jose, CA</li>
-            <li>Buddy; San Francisco, CA</li>
-            <li>Part Time Lover; San Diego, CA</li>
-            <li>Little Wine House; Carlsbad, CA</li>
-          </ol>
+          <p class="list-meta">Very Gen Z list, I know. This will likely change by the end of the year…</p>
+          <div class="list-grid">
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/four-horsemen.jpg" alt="The Four Horsemen" /></div>
+              <span class="list-caption">The Four Horsemen; Brooklyn, NY</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/malatesta-trattoria.jpg" alt="Malatesta Trattoria" /></div>
+              <span class="list-caption">Malatesta Trattoria; West Village, NY</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/moonflower.jpg" alt="Moonflower" /></div>
+              <span class="list-caption">Moonflower; West Village, NY</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/lai-rai.jpg" alt="Lai Rai" /></div>
+              <span class="list-caption">Lai Rai; Chinatown, NY</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/skin-contact.jpg" alt="Skin Contact" /></div>
+              <span class="list-caption">Skin Contact; Lower East Side, NY</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/goodtime-bar.jpg" alt="Goodtime Bar" /></div>
+              <span class="list-caption">Goodtime Bar; San Jose, CA</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/little-wine-house-sj.jpg" alt="Little Wine House San Jose" /></div>
+              <span class="list-caption">Little Wine House; San Jose, CA</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/buddy-sf.jpg" alt="Buddy" /></div>
+              <span class="list-caption">Buddy; San Francisco, CA</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/part-time-lover.jpg" alt="Part Time Lover" /></div>
+              <span class="list-caption">Part Time Lover; San Diego, CA</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/little-wine-house-carlsbad.jpg" alt="Little Wine House Carlsbad" /></div>
+              <span class="list-caption">Little Wine House; Carlsbad, CA</span>
+            </a>
+
+            <button type="button" class="list-toggle-more"></button>
+          </div>
+          <div class="list-footer">
+            <span class="list-count"></span>
+            <button type="button" class="list-toggle-less">Show less</button>
+          </div>
         </div>
       </section>
 
-      <section class="box">
-        <div class="box-header">Perfume Shelf</div>
+      <!-- LIST 4: Perfume Shelf -->
+      <section class="box list-card">
+        <div class="box-header work-header">
+          <div class="work-header-row">
+            <span class="work-company">Perfume Shelf</span>
+            <span class="work-date">12/24/2026</span>
+          </div>
+        </div>
         <div class="box-body">
-          <ul style="margin: 0; padding-left: 18px;">
-            <li>Orphéon — Diptyque</li>
-            <li>Dossier Citrus Matcha</li>
-            <li>Dossier Musky Violet</li>
-            <li>Dossier Woody Sage</li>
-            <li>Glossier You</li>
-            <li>Clinique Happy</li>
-            <li>d'Annam Strawberry Mochi</li>
-            <li>Replica On a Date</li>
-            <li>Le Labo Baie 19</li>
-          </ul>
+          <div class="list-grid">
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/orpheon.jpg" alt="Orpheon Diptyque" /></div>
+              <span class="list-caption">Orpheon — Diptyque</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/dossier-citrus-matcha.jpg" alt="Dossier Citrus Matcha" /></div>
+              <span class="list-caption">Dossier Citrus Matcha</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/dossier-musky-violet.jpg" alt="Dossier Musky Violet" /></div>
+              <span class="list-caption">Dossier Musky Violet</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/dossier-woody-sage.jpg" alt="Dossier Woody Sage" /></div>
+              <span class="list-caption">Dossier Woody Sage</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/glossier-you.jpg" alt="Glossier You" /></div>
+              <span class="list-caption">Glossier You</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/clinique-happy.jpg" alt="Clinique Happy" /></div>
+              <span class="list-caption">Clinique Happy</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/dannam-strawberry-mochi.jpg" alt="Dannam Strawberry Mochi" /></div>
+              <span class="list-caption">Dannam Strawberry Mochi</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/replica-on-a-date.jpg" alt="Replica On a Date" /></div>
+              <span class="list-caption">Replica On a Date</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="list-tile">
+              <div class="list-tile-img"><img src="images/lists/le-labo-baie-19.jpg" alt="Le Labo Baie 19" /></div>
+              <span class="list-caption">Le Labo Baie 19</span>
+            </a>
+
+            <button type="button" class="list-toggle-more"></button>
+          </div>
+          <div class="list-footer">
+            <span class="list-count"></span>
+            <button type="button" class="list-toggle-less">Show less</button>
+          </div>
         </div>
       </section>
-    </main>
-  </div>
 
   <script>
-    document.getElementById('random-link-btn').addEventListener('click', () => {
-      const links = Array.from(document.querySelectorAll('#topic-links a'));
-      if (links.length === 0) return;
-      const randomLink = links[Math.floor(Math.random() * links.length)];
-      window.open(randomLink.href, '_blank', 'noopener');
+    const VISIBLE_COUNT = 6; // How many thumbnails show before "+X"
+
+    document.querySelectorAll(".list-card").forEach((card) => {
+      const tiles = card.querySelectorAll(".list-tile");
+      const total = tiles.length;
+      const moreBtn = card.querySelector(".list-toggle-more");
+      const lessBtn = card.querySelector(".list-toggle-less");
+      const countLabel = card.querySelector(".list-count");
+
+      if (countLabel) {
+        countLabel.textContent = `${total} ${total === 1 ? "item" : "items"}`;
+      }
+
+      const extra = total - VISIBLE_COUNT;
+      if (moreBtn) {
+        if (extra > 0) {
+          moreBtn.textContent = `+${extra}`;
+          moreBtn.addEventListener("click", () => card.classList.add("expanded"));
+        } else {
+          moreBtn.style.display = "none";
+        }
+      }
+
+      if (lessBtn) {
+        lessBtn.addEventListener("click", () => card.classList.remove("expanded"));
+      }
     });
+
+    // Random link button
+    const randomBtn = document.getElementById("random-link-btn");
+    if (randomBtn) {
+      randomBtn.addEventListener("click", () => {
+        const allLinks = Array.from(document.querySelectorAll(".list-tile[href]"))
+          .map((a) => a.href)
+          .filter((href) => href && !href.endsWith("#"));
+        if (allLinks.length === 0) return;
+        const pick = allLinks[Math.floor(Math.random() * allLinks.length)];
+        window.open(pick, "_blank", "noopener");
+      });
+    }
   </script>
 </body>
 </html>
